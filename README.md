@@ -2,7 +2,7 @@
 
  𓏲ּ𝄢 ⠀ **Scott** ⠀ 𓈒 ⠀ Rudy ⠀ ⟢   Steven
 
-18yo  ⠀ ♪ ⠀ ⠀ __whisper 2 int , usually offtab__
+19yo  ⠀ ♪ ⠀ ⠀ __whisper 2 int , usually offtab__
 
 **#1 shinsai+kiyo fan** . always open 2 int
 
