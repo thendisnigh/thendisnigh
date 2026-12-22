@@ -4,6 +4,6 @@
 
 19yo  ⠀ ♪ ⠀ ⠀ __whisper 2 int , usually offtab__
 
-**doubles dni or iwec** . always open 2 int
+**doubles dni or iwec** . any neos
 
 ![desc](https://files.catbox.moe/kqcsa4.webp) ![desc](https://files.catbox.moe/lk3vdt.webp) ![desc](https://files.catbox.moe/pmk7f5.webp)
